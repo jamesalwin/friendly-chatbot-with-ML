@@ -1,0 +1,11 @@
+pattern,intent
+hello,greet
+hi,greet
+hey,greet
+goodbye,bye
+bye,bye
+see you later,bye
+thanks,thanks
+thank you,thanks
+how are you,status
+what's up,status
